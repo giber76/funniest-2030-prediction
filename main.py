@@ -2,14 +2,14 @@
 
 The line was chosen for a concrete, warm family scene: a believable piece
 of 2030 wedding technology undone, gently, by a very familiar relative.
-It is 128 characters, inside the 160-character cap.
+It is 127 characters, inside the 160-character cap.
 """
 
 import os
 
 LINE = (
-    "In 2030, the ring-bearing drone will glide down the aisle flawlessly, "
-    "right until Uncle Ray lunges for it like it's the bouquet."
+    "In 2030, the ring-bearing drone will glide flawlessly down the "
+    "aisle—right until Uncle Ray lunges for it like it's the bouquet."
 )
 
 
